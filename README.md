@@ -15,7 +15,7 @@ A responsive image gallery built with HTML, CSS, and JavaScript as part of my Fr
 - JavaScript (Vanilla)
 
 ## Live Demo
-[Add your GitHub Pages link here]
+[(https://amal-nsur.github.io/CodeAlpha_projectGallery/)]
 
 ## Author
 Amal — Frontend Development Intern at CodeAlpha# CodeAlpha_projectGallery
